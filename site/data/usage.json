@@ -51,6 +51,48 @@
       "complete": false
     },
     {
+      "title": "Kilnwhirl",
+      "slug": "kilnwhirl",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
+      "title": "Lantern Lens",
+      "slug": "lantern-lens",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
+      "title": "Magnet Yard",
+      "slug": "magnet-yard",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
+      "title": "Mothlight Matinee",
+      "slug": "mothlight-matinee",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
+      "title": "Patchwheel Parade",
+      "slug": "patchwheel-parade",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
+      "title": "Pebble Putt",
+      "slug": "pebble-putt",
+      "processed_tokens": null,
+      "noncached_output_tokens": null,
+      "complete": false
+    },
+    {
       "title": "Runes & Ruins",
       "slug": "runes-and-ruines",
       "processed_tokens": 7534605,
